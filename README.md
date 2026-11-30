@@ -156,6 +156,7 @@ List links and description
 | [Find Sec Bugs](https://find-sec-bugs.github.io/)     | Security audits plugin for Java Web Applications.                      |
 | [Ghidra](https://ghidra-sre.org/)                     | NSA reverse engineering tool.                                          |
 | [ghidraMCP](https://github.com/LaurieWired/GhidraMCP) | Autonomous reverse engineering with Ghidra using Model Context Protocol.|
+| [har-sanitizer](https://github.com/hanzili/har-sanitizer) | Zero-dependency offline Python 3 CLI to redact cookies, Bearer tokens, JWTs, API keys, and emails from HTTP Archive (.har) files before sharing. |
 | [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) | Infostealer malware exposure checker.                        |
 | [IPASIS](https://ipasis.com)                          | Real-time bot detection and fraud prevention API with IP reputation, proxy/VPN detection, and email validation. |
 | [Metasploit Framework](https://www.metasploit.com/)   | Pentesting framework used by Kali Linux.                               |
