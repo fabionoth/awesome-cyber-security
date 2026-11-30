@@ -37,6 +37,7 @@ List links and description
 
 | Link | Description | 
 | ------ | ------- | 
+| [aicertexams.com](https://aicertexams.com/) | Free timed Claude AI certification practice exams for CCAR-F, CCAR-P v1.1, CCDV-F, and CCAO-F covering AI architecture, safety, and deployment topics. |
 | [CEH - Certified Ethical Hacker](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/) | A Certified Ethical Hacker is a skilled professional who understands and knows how to look for weaknesses and vulnerabilities in target systems and uses the same knowledge and tools as a malicious hacker, but in a lawful and legitimate manner to assess the security posture of a target system(s). The CEH credential certifies individuals in the specific network security discipline of Ethical Hacking from a vendor-neutral perspective. | 
 | [CISSP - CERTIFIED INFORMATION SYSTEMS SECURITY PROFESSIONAL](https://www.isc2.org/Certifications/CISSP) | The Certified Information Systems Security Professional (CISSP) is an information security certification for security analysts. |
 | [CompTIA Security +](https://certification.comptia.org/certifications/security) | CompTIA Security+ is a global certification that validates the baseline skills you need to perform core security functions     and pursue an IT security career. |
