@@ -34,6 +34,7 @@ List links and description
 ### <a name="certification"></a>Certification
 
 - [Courseiva](https://courseiva.com/certifications/security-plus) — Free cybersecurity certification practice questions for Security+, CISSP, CEH, and CySA+ with detailed explanations.
+- [Certopolis](https://certopolis.com/?src=awesome-cyber) — Free practice questions for CompTIA Security+, Network+, A+ and CISSP, played as a town-building game; every question cites its public source and every answer option is explained.
 
 | Link | Description | 
 | ------ | ------- | 
