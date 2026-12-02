@@ -103,6 +103,7 @@ List links and description
 | [Shellter](https://shellterlabs.com) | Social Network focused on information security |
 | [CyberPython](https://pythoncyber.go.ro) | Practical cyber security challenges with own research |
 | [OSS – OopsSec Store](https://github.com/kOaDT/oss-oopssec-store) | Self-hosted CTF platform with intentionally vulnerable e-commerce application. Quick setup with `npx create-oss-store`. |
+| [SOC Home Lab](https://szzxli.github.io/soc-home-lab/web/?ref=fabionoth) | Free, open-source blue-team labs on synthetic data (AWS mini-SOC, CloudTrail IOC analysis, phishing analysis, ELF triage, CISA KEV threat hunting) |
 
 ### <a name="hackactivism"></a>Non-legal Cyber activism
 | Link | Description | 
