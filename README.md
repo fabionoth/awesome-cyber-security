@@ -150,6 +150,7 @@ List links and description
 | Link                                                  | Description                                                            |
 | ----------------------------------------------------- | ---------------------------------------------------------------------- |
 | [Beelzebub](https://github.com/mariocandela/beelzebub)| A secure low code honeypot framework, leveraging AI for System Virtualization. |
+| [BrowserBox](https://browserbox.io/go/int-awesome-cyber-security?to=evaluate) | Commercial self-hosted remote browser isolation (RBI) for untrusted URL investigation, DLP policy enforcement, and contractor web access. |
 | [CrackStation](https://crackstation.net/)             | Uses lookup tables to crack password hashes.                           |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | Collaborative IPS/IDS, analyzes visitor behavior & adapts responses.   |
 | [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) | Search public GitHub proof-of-concept repositories by CVE identifier, with 30,000+ CVEs indexed and updated daily. |
