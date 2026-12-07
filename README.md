@@ -149,6 +149,7 @@ List links and description
 
 | Link                                                  | Description                                                            |
 | ----------------------------------------------------- | ---------------------------------------------------------------------- |
+| [Agent Primitives (ap)](https://github.com/xgbtxy/ap) | Zero-dependency Rust CLI and MCP server for 10-language AST mapping, symbol-level inspection, and static security auditing (Solidity, Vyper, Move, Anchor, Rust, Go, Python, TS/JS, C/C++, Java). |
 | [Beelzebub](https://github.com/mariocandela/beelzebub)| A secure low code honeypot framework, leveraging AI for System Virtualization. |
 | [CrackStation](https://crackstation.net/)             | Uses lookup tables to crack password hashes.                           |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | Collaborative IPS/IDS, analyzes visitor behavior & adapts responses.   |
