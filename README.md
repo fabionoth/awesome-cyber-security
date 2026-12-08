@@ -161,6 +161,7 @@ List links and description
 | [Metasploit Framework](https://www.metasploit.com/)   | Pentesting framework used by Kali Linux.                               |
 | [Netcat](http://netcat.sourceforge.net/)              | Networking utility for TCP/IP protocol.                                |
 | [NMap](https://nmap.org/)                             | Network discovery and security auditing tool.                          |
+| [Orbit Security](https://github.com/CmfH009/Orbit-Security) | Open-source read-only DNS and perimeter auditor (52 takeover providers, DMARC/SPF/CAA, crt.sh TLS/CT, SARIF 2.1.0 CI gate, zero-backend browser DoH scanner). |
 | [OSSEC](https://www.ossec.net/)                       | Multiplatform open-source HIDS.                                        |
 | [OWASP ZAP](https://www.zaproxy.org)                  | Open-source MITM proxy for security testing.                           |
 | [Pareto Security](https://paretosecurity.com/apps)    | Open-source systray app for basic security hygiene on Linux/Mac/Wins desktops.|
