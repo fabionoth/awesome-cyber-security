@@ -103,6 +103,7 @@ List links and description
 | [Shellter](https://shellterlabs.com) | Social Network focused on information security |
 | [CyberPython](https://pythoncyber.go.ro) | Practical cyber security challenges with own research |
 | [OSS – OopsSec Store](https://github.com/kOaDT/oss-oopssec-store) | Self-hosted CTF platform with intentionally vulnerable e-commerce application. Quick setup with `npx create-oss-store`. |
+| [Ratchet Station](https://github.com/Curtis-Thomas/ratchet-station) | Open-source vulnerable web app with a live target: capture an OWASP Top 10 (2025) flag for first blood; the hole gets patched and the next version ships harder. |
 
 ### <a name="hackactivism"></a>Non-legal Cyber activism
 | Link | Description | 
