@@ -165,6 +165,7 @@ List links and description
 | [OWASP ZAP](https://www.zaproxy.org)                  | Open-source MITM proxy for security testing.                           |
 | [Pareto Security](https://paretosecurity.com/apps)    | Open-source systray app for basic security hygiene on Linux/Mac/Wins desktops.|
 | [Pixee](https://pixee.ai)                             | Finds security & performance issues in code and creates merge-ready pull requests.|
+| [Proofile Business Due Diligence](https://proofile.ai/diligence) | Automated corporate registry, litigation, and public-records OSINT due diligence platform with free previews. |
 | [PunkSPIDER](https://www.punkspider.org)              | Web application vulnerability search engine.                           |
 | [Vulert](https://www.vulert.com)                      | Vulert secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports Js, PHP, Java, Python, and more.|
 | [rengine](https://github.com/yogeshojha/rengine)      | reNgine is an automated reconnaissance framework for web applications with a focus on highly configurable streamlined recon process |
