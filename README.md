@@ -166,6 +166,7 @@ List links and description
 | [Pareto Security](https://paretosecurity.com/apps)    | Open-source systray app for basic security hygiene on Linux/Mac/Wins desktops.|
 | [Pixee](https://pixee.ai)                             | Finds security & performance issues in code and creates merge-ready pull requests.|
 | [PunkSPIDER](https://www.punkspider.org)              | Web application vulnerability search engine.                           |
+| [QuorumProof DMARC Checker](https://quorumproof.com/tools/dmarc-checker/) | Free browser tool to look up domain DMARC TXT records (p, sp, adkim, aspf, rua) and test draft policies without signup. |
 | [Vulert](https://www.vulert.com)                      | Vulert secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports Js, PHP, Java, Python, and more.|
 | [rengine](https://github.com/yogeshojha/rengine)      | reNgine is an automated reconnaissance framework for web applications with a focus on highly configurable streamlined recon process |
 | [Sonarqube](https://www.sonarqube.org/)               | Static code reviewer.                                                  |
