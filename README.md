@@ -174,6 +174,7 @@ List links and description
 | [UUSEC WAF](https://github.com/Safe3/uusec-waf)       | Industry-leading free, high-performance, AI and semantic technology Web Application Firewall. |
 | [w3af](http://w3af.org/)                              | Web Application Attack and Audit Framework.                            |
 | [Wazuh](https://wazuh.com)                            | Security monitoring solution for threat detection and compliance.      |
+| [Webin CVE, CISA KEV & OSV SBOM Scanner](https://webinstudio-plugins.github.io/webin-studio-products/cve-triage.html) | Zero-signup vulnerability triage playground and Python CLI joining MITRE CVE, CISA KEV active exploits, FIRST EPSS probability, and Google OSV package/SBOM audits. |
 | [Wireshark](https://www.wireshark.org/)               | Network protocol analyzer.                                             |
 | [Zeek](https://www.zeek.org/)                         | Network security monitoring tool.                                      |
 | [zeek2es](https://github.com/corelight/zeek2es)       | Converts Zeek logs to Elastic/OpenSearch.                              |
