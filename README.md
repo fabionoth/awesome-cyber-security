@@ -186,7 +186,6 @@ List links and description
 | [subdomainradar](https://subdomainradar.io)           | All-in-one recon platform: 50+ data sources for subdomain discovery, port & vulnerability scans, screenshots, and API access |
 | [leakradar](https://leakradar.io)                     | Instant search across 2 B+ plain-text info-stealer credentials; email, domain, metadata queries, monitoring & API |
 | [AzureFox](https://github.com/TacoRocket/AzureFox)    | Azure attack-path and privilege-chaining CLI for surfacing high-impact paths, usable pivots, and trust boundaries to break. |
-| [pwner](https://github.com/0x45dd/pwner)    | Agentic network and Active Directory pentest CLI driven by a local LLM; orchestrates nmap, nuclei, impacket and netexec with scope enforcement. |
 
 
 ### <a name="ai-based-products"></a>AI-Based Security Products
@@ -197,6 +196,7 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Open-source (AGPL-3.0) AI-powered penetration testing platform with evidence-backed findings for web, API, Active Directory, and Kubernetes security assessments. |
 | [garak](https://github.com/NVIDIA/garak) | Open-source LLM vulnerability scanner for assessing the security of language models. |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
+| [pwner](https://github.com/0x45dd/pwner) | Open-source (AGPL-3.0) AI-powered network and Active Directory penetration testing CLI for authorized assessments, with local or hosted LLM support. |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Open-source Microsoft toolkit for identifying risks and red teaming generative AI systems. |
 
 ### <a name="books"></a>Books
