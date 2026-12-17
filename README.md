@@ -155,6 +155,7 @@ List links and description
 | [Beelzebub](https://github.com/mariocandela/beelzebub)| A secure low code honeypot framework, leveraging AI for System Virtualization. |
 | [BreachDetect](https://breachdetect.net/) | Commercial breach exposure monitoring service for authorized organizations, with alerts and a limited free masked exposure check. |
 | [BunkerWeb](https://github.com/bunkerity/bunkerweb)   | Open-source Web Application Firewall and reverse proxy.                |
+| [CISA KEV Security Gate](https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action) | Zero-dependency GitHub Action that gates CI/CD builds against the live CISA Known Exploited Vulnerabilities (KEV) catalog from CVEs, CycloneDX/SPDX SBOMs, SARIF, or lockfiles. |
 | [CrackStation](https://crackstation.net/)             | Uses lookup tables to crack password hashes.                           |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | Collaborative IPS/IDS, analyzes visitor behavior & adapts responses.   |
 | [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) | Search public GitHub proof-of-concept repositories by CVE identifier, with 30,000+ CVEs indexed and updated daily. |
