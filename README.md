@@ -187,6 +187,7 @@ List links and description
 | [subdomainradar](https://subdomainradar.io)           | All-in-one recon platform: 50+ data sources for subdomain discovery, port & vulnerability scans, screenshots, and API access |
 | [leakradar](https://leakradar.io)                     | Instant search across 2 B+ plain-text info-stealer credentials; email, domain, metadata queries, monitoring & API |
 | [AzureFox](https://github.com/TacoRocket/AzureFox)    | Azure attack-path and privilege-chaining CLI for surfacing high-impact paths, usable pivots, and trust boundaries to break. |
+| [NetAPI](https://netapi.com/datasets-all-domains/) | Daily lists and CSV datasets of registered domains across 1,400+ TLDs (IP, DNS, registrar, WHOIS dates), including the domains registered and deleted in the last 24 hours. |
 
 
 ### <a name="ai-based-products"></a>AI-Based Security Products
