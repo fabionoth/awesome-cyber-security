@@ -159,7 +159,6 @@ List links and description
 | [ghidraMCP](https://github.com/LaurieWired/GhidraMCP) | Autonomous reverse engineering with Ghidra using Model Context Protocol.|
 | [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) | Infostealer malware exposure checker.                        |
 | [IPASIS](https://ipasis.com)                          | Real-time bot detection and fraud prevention API with IP reputation, proxy/VPN detection, and email validation. |
-| [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Open source (GPL 3.0) autonomous AI penetration testing platform for web, API, Active Directory and Kubernetes with proof of exploitation. |
 | [Metasploit Framework](https://www.metasploit.com/)   | Pentesting framework used by Kali Linux.                               |
 | [Netcat](http://netcat.sourceforge.net/)              | Networking utility for TCP/IP protocol.                                |
 | [NMap](https://nmap.org/)                             | Network discovery and security auditing tool.                          |
@@ -189,6 +188,7 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 
 | Link | Description |
 | ------ | ------ |
+| [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Open-source (AGPL-3.0) AI-powered penetration testing platform with evidence-backed findings for web, API, Active Directory, and Kubernetes security assessments. |
 | [garak](https://github.com/NVIDIA/garak) | Open-source LLM vulnerability scanner for assessing the security of language models. |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Open-source Microsoft toolkit for identifying risks and red teaming generative AI systems. |
