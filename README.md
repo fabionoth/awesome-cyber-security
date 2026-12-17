@@ -21,6 +21,7 @@ List links and description
 * [Courses and Guides Sites](#courses)
 * [OS - Operation Systens](#os)
 * [Tools](#os)
+* [AI-Based Security Products](#ai-based-products)
 
 
 
@@ -181,6 +182,15 @@ List links and description
 | [leakradar](https://leakradar.io)                     | Instant search across 2 B+ plain-text info-stealer credentials; email, domain, metadata queries, monitoring & API |
 | [AzureFox](https://github.com/TacoRocket/AzureFox)    | Azure attack-path and privilege-chaining CLI for surfacing high-impact paths, usable pivots, and trust boundaries to break. |
 
+
+### <a name="ai-based-products"></a>AI-Based Security Products
+AI-powered cybersecurity products, autonomous security agents, and tools for securing AI and large language model (LLM) systems.
+
+| Link | Description |
+| ------ | ------ |
+| [garak](https://github.com/NVIDIA/garak) | Open-source LLM vulnerability scanner for assessing the security of language models. |
+| [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
+| [PyRIT](https://github.com/microsoft/PyRIT) | Open-source Microsoft toolkit for identifying risks and red teaming generative AI systems. |
 
 ### <a name="books"></a>Books
 | Link | Description |
