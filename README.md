@@ -134,6 +134,7 @@ List links and description
 | [LabEx](https://labex.io/skilltrees/cybersecurity)  | Free & paid cybersecurity hands-on labs  | 
 | [Offensive CyberSec Cheat Sheet](https://github.com/AmitR12/Cybersec) | A comprehensive and accessible cheat sheet for offensive cybersecurity commands and tools. |
 | [RansomLeak](https://ransomleak.com/learning/) | Free browser-based labs for security awareness, OWASP Web and API Top 10, cloud, Git, and AI security |
+| [NosisTech AI Governance Templates](https://nosistech.com/ai-governance-templates-start-here/) | CC BY 4.0 Word and Excel templates for small and mid-size companies: an AI acceptable-use policy, an AI tool register, an AI vendor security questionnaire, and an AI incident response playbook. |
 
 ### <a name="os"></a>OS - Operation Systens 
 | Link | Description | 
