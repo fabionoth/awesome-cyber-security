@@ -177,6 +177,7 @@ List links and description
 | [ShieldLabs](https://shieldlabs.ai/) | Fraud detection and prevention with device identification, bot detection, VPN/proxy/Tor risk signals, and account-abuse detection. |
 | [Sonarqube](https://www.sonarqube.org/)               | Static code reviewer.                                                  |
 | [Stellastra](https://stellastra.com/email-deliverability-check) | Email authentication and security issues scanner.                      |
+| [Supabase RLS Browser Checker](https://github.com/PastLiiight/supabase-rls-browser-checker) | Zero-upload MIT browser-local checker for Supabase RLS policies, PostgreSQL migration locks, `.env` secrets, and Stripe webhooks (12 deterministic rules). |
 | [TCPDump](https://www.tcpdump.org/tcpdump_man.html)   | Network packet analysis tool.                                          |
 | [UUSEC WAF](https://github.com/Safe3/uusec-waf)       | Industry-leading free, high-performance, AI and semantic technology Web Application Firewall. |
 | [w3af](http://w3af.org/)                              | Web Application Attack and Audit Framework.                            |
