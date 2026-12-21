@@ -199,6 +199,8 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
 | [pwner](https://github.com/0x45dd/pwner) | Open-source (AGPL-3.0) AI-powered network and Active Directory penetration testing CLI for authorized assessments, with local or hosted LLM support. |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Open-source Microsoft toolkit for identifying risks and red teaming generative AI systems. |
+| [MCPCheck](https://github.com/mayleaf/mcpcheck) | Open-source CLI, GitHub Action, and hosted MCP server that audits `mcp.json` configs for plaintext secrets, risky flags, and prompt-injection/context bloat. |
+| [SecHeader](https://github.com/mayleaf/secheader) | Open-source CLI and hosted HTTP security-header auditor checking CSP, HSTS, X-Frame-Options, Referrer-Policy, and cookie flags with server hardening snippets. |
 
 ### <a name="books"></a>Books
 | Link | Description |
