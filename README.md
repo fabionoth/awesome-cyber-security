@@ -152,6 +152,7 @@ List links and description
 
 | Link                                                  | Description                                                            |
 | ----------------------------------------------------- | ---------------------------------------------------------------------- |
+| [agents-md-appsec-starter](https://github.com/cve-fix-playbook/agents-md-appsec-starter) | MIT-licensed AGENTS.md guardrails that keep AI coding agents from unsafe dependency CVE fixes, plus an OSV-Scanner GitHub Actions workflow that fails pull requests introducing new known vulnerabilities. |
 | [Beelzebub](https://github.com/mariocandela/beelzebub)| A secure low code honeypot framework, leveraging AI for System Virtualization. |
 | [BreachDetect](https://breachdetect.net/) | Commercial breach exposure monitoring service for authorized organizations, with alerts and a limited free masked exposure check. |
 | [BunkerWeb](https://github.com/bunkerity/bunkerweb)   | Open-source Web Application Firewall and reverse proxy.                |
