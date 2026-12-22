@@ -126,6 +126,7 @@ List links and description
 ### <a name="courses"></a>Courses and Guides Sites
 | Link | Description |
 | ----- | ------ |
+| [Better Hacker](https://betterhacker.org/) | Free beginner cybersecurity lessons, hands-on labs, practical field guides, and defensive security investigations. |
 | [Cybrary](https://www.cybrary.it/) | Free and Open Source Cyber Security Learning | 
 | [O Tao do Desenvolvimento Seguro](https://github.com/forkd/seguranca) | [PT-BR] Safe Development Guide | 
 | [Guru99](https://www.guru99.com/ethical-hacking-tutorials.html/) | Website with guides and a Free Ethical Hacking Course |
