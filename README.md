@@ -170,6 +170,7 @@ List links and description
 | [OSSEC](https://www.ossec.net/)                       | Multiplatform open-source HIDS.                                        |
 | [OWASP ZAP](https://www.zaproxy.org)                  | Open-source MITM proxy for security testing.                           |
 | [Pareto Security](https://paretosecurity.com/apps)    | Open-source systray app for basic security hygiene on Linux/Mac/Wins desktops.|
+| [PDF Redaction Leak Checker](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | Open-source (MIT) CLI, 25-fixture diagnostic corpus, and zero-upload browser checker that detects fake black-box PDF redactions leaking underlying text or metadata. |
 | [Pixee](https://pixee.ai)                             | Finds security & performance issues in code and creates merge-ready pull requests.|
 | [PunkSPIDER](https://www.punkspider.org)              | Web application vulnerability search engine.                           |
 | [Vulert](https://www.vulert.com)                      | Vulert secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports Js, PHP, Java, Python, and more.|
