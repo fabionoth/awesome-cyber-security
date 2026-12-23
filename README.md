@@ -134,6 +134,7 @@ List links and description
 | [LabEx](https://labex.io/skilltrees/cybersecurity)  | Free & paid cybersecurity hands-on labs  | 
 | [Offensive CyberSec Cheat Sheet](https://github.com/AmitR12/Cybersec) | A comprehensive and accessible cheat sheet for offensive cybersecurity commands and tools. |
 | [RansomLeak](https://ransomleak.com/learning/) | Free browser-based labs for security awareness, OWASP Web and API Top 10, cloud, Git, and AI security |
+| [Linux Hardening by Threat Model](https://secure-os.org/articles/linux-hardening/) | Free guide to hardening a Linux desktop or server step by step: sysctl kernel settings, AppArmor/SELinux, SSH, firewall and audit, ordered by threat model |
 
 ### <a name="os"></a>OS - Operation Systens 
 | Link | Description | 
