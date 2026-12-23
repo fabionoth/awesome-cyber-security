@@ -196,6 +196,7 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 | ------ | ------ |
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Open-source (AGPL-3.0) AI-powered penetration testing platform with evidence-backed findings for web, API, Active Directory, and Kubernetes security assessments. |
 | [garak](https://github.com/NVIDIA/garak) | Open-source LLM vulnerability scanner for assessing the security of language models. |
+| [Beacon Firewall](https://beaconfirewall.com) | Offline prompt-injection firewall for AI agents; checks tool outputs, emails, documents and MCP tool descriptions for hidden instructions before the agent acts. Closed-source engine, free for individual developers. |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
 | [pwner](https://github.com/0x45dd/pwner) | Open-source (AGPL-3.0) AI-powered network and Active Directory penetration testing CLI for authorized assessments, with local or hosted LLM support. |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Open-source Microsoft toolkit for identifying risks and red teaming generative AI systems. |
