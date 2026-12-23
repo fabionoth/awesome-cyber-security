@@ -35,6 +35,7 @@ List links and description
 ### <a name="certification"></a>Certification
 
 - [Courseiva](https://courseiva.com/certifications/security-plus) — Free cybersecurity certification practice questions for Security+, CISSP, CEH, and CySA+ with detailed explanations.
+- [CyberJobs.cc practice tests](https://cyberjobs.cc/cybersecurity-practice-tests): Free practice tests for nine exams (Security+, CISSP, CISM, CISA, CCSP, CRISC, CySA+, SC-200, AWS Security), with the reason for every option and the public document each answer rests on. No sign-up.
 
 | Link | Description | 
 | ------ | ------- | 
