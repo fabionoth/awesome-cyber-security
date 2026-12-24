@@ -35,6 +35,7 @@ List links and description
 ### <a name="certification"></a>Certification
 
 - [Courseiva](https://courseiva.com/certifications/security-plus) — Free cybersecurity certification practice questions for Security+, CISSP, CEH, and CySA+ with detailed explanations.
+- [SecurityCertPrep](https://securitycertprep.com/) — Free, original practice questions for 21 security certifications including CISSP, CISM, CISA and Security+, with the trap behind every wrong answer. No sign-up.
 
 | Link | Description | 
 | ------ | ------- | 
