@@ -154,6 +154,7 @@ List links and description
 | ----------------------------------------------------- | ---------------------------------------------------------------------- |
 | [Beelzebub](https://github.com/mariocandela/beelzebub)| A secure low code honeypot framework, leveraging AI for System Virtualization. |
 | [BreachDetect](https://breachdetect.net/) | Commercial breach exposure monitoring service for authorized organizations, with alerts and a limited free masked exposure check. |
+| [BreachRate](https://breachrate.com) | Free data-breach cost calculator and vendor security posture rating tool for public domains, with instant risk estimates and optional paid monitoring. |
 | [BunkerWeb](https://github.com/bunkerity/bunkerweb)   | Open-source Web Application Firewall and reverse proxy.                |
 | [CrackStation](https://crackstation.net/)             | Uses lookup tables to crack password hashes.                           |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | Collaborative IPS/IDS, analyzes visitor behavior & adapts responses.   |
