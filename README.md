@@ -105,6 +105,7 @@ List links and description
 | [Shellter](https://shellterlabs.com) | Social Network focused on information security |
 | [CyberPython](https://pythoncyber.go.ro) | Practical cyber security challenges with own research |
 | [OSS – OopsSec Store](https://github.com/kOaDT/oss-oopssec-store) | Self-hosted CTF platform with intentionally vulnerable e-commerce application. Quick setup with `npx create-oss-store`. |
+| [No Filter Cyber Briefing Room](https://nofiltercyber.com/training/briefing-room/security-plus/) | 38 free CompTIA Security+ SY0-801 video lessons, mapped to the exam objectives. |
 
 ### <a name="hackactivism"></a>Non-legal Cyber activism
 | Link | Description | 
@@ -134,6 +135,7 @@ List links and description
 | [LabEx](https://labex.io/skilltrees/cybersecurity)  | Free & paid cybersecurity hands-on labs  | 
 | [Offensive CyberSec Cheat Sheet](https://github.com/AmitR12/Cybersec) | A comprehensive and accessible cheat sheet for offensive cybersecurity commands and tools. |
 | [RansomLeak](https://ransomleak.com/learning/) | Free browser-based labs for security awareness, OWASP Web and API Top 10, cloud, Git, and AI security |
+| [No Filter Cyber Range](https://nofiltercyber.com/range/) | Free timed practice questions for Security+ and CISSP with feedback on each answer. |
 
 ### <a name="os"></a>OS - Operation Systens 
 | Link | Description | 
