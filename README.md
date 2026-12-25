@@ -194,6 +194,7 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 
 | Link | Description |
 | ------ | ------ |
+| [AgentVault](https://github.com/ofraMesseJ/AgentVault) | Open-source (MIT) hardened Python runtime and containment vault for autonomous AI agents enforcing tool boundaries, spend caps, zero-secret isolation, and a 1-call kill-switch. |
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Open-source (AGPL-3.0) AI-powered penetration testing platform with evidence-backed findings for web, API, Active Directory, and Kubernetes security assessments. |
 | [garak](https://github.com/NVIDIA/garak) | Open-source LLM vulnerability scanner for assessing the security of language models. |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
