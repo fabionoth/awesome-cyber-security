@@ -199,6 +199,7 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
 | [pwner](https://github.com/0x45dd/pwner) | Open-source (AGPL-3.0) AI-powered network and Active Directory penetration testing CLI for authorized assessments, with local or hosted LLM support. |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Open-source Microsoft toolkit for identifying risks and red teaming generative AI systems. |
+| [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) | Security audit tool and scanner for MCP servers. |
 
 ### <a name="books"></a>Books
 | Link | Description |
