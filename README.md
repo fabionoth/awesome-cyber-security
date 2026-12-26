@@ -172,6 +172,7 @@ List links and description
 | [Pareto Security](https://paretosecurity.com/apps)    | Open-source systray app for basic security hygiene on Linux/Mac/Wins desktops.|
 | [Pixee](https://pixee.ai)                             | Finds security & performance issues in code and creates merge-ready pull requests.|
 | [PunkSPIDER](https://www.punkspider.org)              | Web application vulnerability search engine.                           |
+| [qsg-verify](https://github.com/quorumsealgroup/qsg-verify) | MIT-licensed, zero-dependency offline SHA-256 verifier for files and CHECKSUMS.txt / SHA256SUMS.txt lists. |
 | [Vulert](https://www.vulert.com)                      | Vulert secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports Js, PHP, Java, Python, and more.|
 | [rengine](https://github.com/yogeshojha/rengine)      | reNgine is an automated reconnaissance framework for web applications with a focus on highly configurable streamlined recon process |
 | [ShieldLabs](https://shieldlabs.ai/) | Fraud detection and prevention with device identification, bot detection, VPN/proxy/Tor risk signals, and account-abuse detection. |
