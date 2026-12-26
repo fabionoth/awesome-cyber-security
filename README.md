@@ -179,6 +179,7 @@ List links and description
 | [Stellastra](https://stellastra.com/email-deliverability-check) | Email authentication and security issues scanner.                      |
 | [TCPDump](https://www.tcpdump.org/tcpdump_man.html)   | Network packet analysis tool.                                          |
 | [UUSEC WAF](https://github.com/Safe3/uusec-waf)       | Industry-leading free, high-performance, AI and semantic technology Web Application Firewall. |
+| [vimplement Threat Intel & Sanctions MCP](https://github.com/bergvictor/vimplement-mcp-toolkit) | Hosted zero-auth Streamable HTTP MCP server and x402 API for CISA KEV ransomware tracking, NVD CVE lookups, and US Treasury OFAC SDN sanctions and crypto wallet screening. |
 | [w3af](http://w3af.org/)                              | Web Application Attack and Audit Framework.                            |
 | [Wazuh](https://wazuh.com)                            | Security monitoring solution for threat detection and compliance.      |
 | [Wireshark](https://www.wireshark.org/)               | Network protocol analyzer.                                             |
