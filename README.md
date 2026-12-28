@@ -155,6 +155,7 @@ List links and description
 | [Beelzebub](https://github.com/mariocandela/beelzebub)| A secure low code honeypot framework, leveraging AI for System Virtualization. |
 | [BreachDetect](https://breachdetect.net/) | Commercial breach exposure monitoring service for authorized organizations, with alerts and a limited free masked exposure check. |
 | [BunkerWeb](https://github.com/bunkerity/bunkerweb)   | Open-source Web Application Firewall and reverse proxy.                |
+| [cra-ce-evidence-action](https://github.com/Liebreich-dev/cra-ce-evidence-action) | MIT-licensed zero-dependency Python CLI and GitHub Action for CycloneDX 1.6 SBOMs, OSV.dev/CISA KEV checks, CSAF 2.0 VEX, EU CRA technical file drafts, and RFC 3161 TSA timestamp proofs. |
 | [CrackStation](https://crackstation.net/)             | Uses lookup tables to crack password hashes.                           |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) | Collaborative IPS/IDS, analyzes visitor behavior & adapts responses.   |
 | [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) | Search public GitHub proof-of-concept repositories by CVE identifier, with 30,000+ CVEs indexed and updated daily. |
