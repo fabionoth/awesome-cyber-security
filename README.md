@@ -35,6 +35,7 @@ List links and description
 ### <a name="certification"></a>Certification
 
 - [Courseiva](https://courseiva.com/certifications/security-plus) — Free cybersecurity certification practice questions for Security+, CISSP, CEH, and CySA+ with detailed explanations.
+- [ExamWizardz](https://www.examwizardz.app/pbq-practice) — Freemium CompTIA A+, Network+, and Security+ practice platform with free interactive performance-based questions and labs; no account required for the free selection.
 
 | Link | Description | 
 | ------ | ------- | 
