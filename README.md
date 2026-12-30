@@ -93,6 +93,7 @@ List links and description
 | ------ | ------ |
 | [BetterMotherFucking CTF](https://github.com/qmemcpy/bettermotherfuckingctf) | MotherfuckingCTF inspired platform. But better. |
 | [CTF365](https://ctf365.com/) | CTF Practicing |
+| [Codelivly](https://codelivly.com/practice) | Free guided labs, incident simulations and beginner CTF challenges in the browser. Account needed. |
 | [FBCTF](https://github.com/facebook/fbctf) | Facebook Capture the Flag |
 | [Hacker Experience](https://hackerexperience.com/) | Game of Hacker Experience  |
 | [Hackflag](https://hackaflag.com.br) | Brazilian Hackflag |
