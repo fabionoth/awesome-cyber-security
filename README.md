@@ -196,6 +196,7 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 | ------ | ------ |
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Open-source (AGPL-3.0) AI-powered penetration testing platform with evidence-backed findings for web, API, Active Directory, and Kubernetes security assessments. |
 | [garak](https://github.com/NVIDIA/garak) | Open-source LLM vulnerability scanner for assessing the security of language models. |
+| [JEV Perspective & Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) | Open-source (MIT) MCP server and safety guardrail providing drop-in Perspective API migration, multimodal prompt-injection pre-filtering, UTS #39 anti-obfuscation stripping, and GDPR/PIPA PII redaction. |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
 | [pwner](https://github.com/0x45dd/pwner) | Open-source (AGPL-3.0) AI-powered network and Active Directory penetration testing CLI for authorized assessments, with local or hosted LLM support. |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Open-source Microsoft toolkit for identifying risks and red teaming generative AI systems. |
