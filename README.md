@@ -35,6 +35,7 @@ List links and description
 ### <a name="certification"></a>Certification
 
 - [Courseiva](https://courseiva.com/certifications/security-plus) — Free cybersecurity certification practice questions for Security+, CISSP, CEH, and CySA+ with detailed explanations.
+- [PassPlus](https://www.studypassplus.com) - Practice tests for CompTIA Security+, Network+ and A+. One free timed 90-question exam per cert and at least 25 free practice questions, no signup. The full question bank is a one-time payment.
 
 | Link | Description | 
 | ------ | ------- | 
