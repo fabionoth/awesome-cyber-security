@@ -170,6 +170,7 @@ List links and description
 | [OSSEC](https://www.ossec.net/)                       | Multiplatform open-source HIDS.                                        |
 | [OWASP ZAP](https://www.zaproxy.org)                  | Open-source MITM proxy for security testing.                           |
 | [Pareto Security](https://paretosecurity.com/apps)    | Open-source systray app for basic security hygiene on Linux/Mac/Wins desktops.|
+| [PentestOrbit](https://pentestorbit.runlocaltools.com/) | Browser-local DRAFT pentest report builder with CVSS 3.1/4.0 scoring, CWE/OWASP categories, evidence screenshots, print-to-PDF and Markdown export; free core edition (MIT) on GitHub, with an optional $29 one-time Pro license (DOCX export, project library, batch ZIP). |
 | [Pixee](https://pixee.ai)                             | Finds security & performance issues in code and creates merge-ready pull requests.|
 | [PunkSPIDER](https://www.punkspider.org)              | Web application vulnerability search engine.                           |
 | [Vulert](https://www.vulert.com)                      | Vulert secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports Js, PHP, Java, Python, and more.|
