@@ -166,10 +166,12 @@ List links and description
 | [Metasploit Framework](https://www.metasploit.com/)   | Pentesting framework used by Kali Linux.                               |
 | [Netcat](http://netcat.sourceforge.net/)              | Networking utility for TCP/IP protocol.                                |
 | [NMap](https://nmap.org/)                             | Network discovery and security auditing tool.                          |
+| [NOCTUA DMARC/SPF Generator](https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html) | Browser-local RFC 7489/7208 DMARC, SPF (with 10-DNS-lookup counter), and BIMI TXT record generator and syntax checker with zero signup or telemetry. |
 | [OPF (Open Pentest Format)](https://cairnsecurity.com/opf) | Open, portable JSON format and open-source converters (SARIF, DefectDojo, GitLab, Markdown) for pentest findings and finding libraries. |
 | [OSSEC](https://www.ossec.net/)                       | Multiplatform open-source HIDS.                                        |
 | [OWASP ZAP](https://www.zaproxy.org)                  | Open-source MITM proxy for security testing.                           |
 | [Pareto Security](https://paretosecurity.com/apps)    | Open-source systray app for basic security hygiene on Linux/Mac/Wins desktops.|
+| [PCI DSS 6.4.3 Checkout CSP Builder](https://kkhomej33-netizen.github.io/noctua-open-index/tools/pci-643-csp-builder.html) | Browser-local Content-Security-Policy and SRI policy generator tailored for Stripe, PayPal, Adyen, Braintree, Klarna, and Shopify Pay checkout pages under PCI DSS v4.0.1 Req 6.4.3. |
 | [Pixee](https://pixee.ai)                             | Finds security & performance issues in code and creates merge-ready pull requests.|
 | [PunkSPIDER](https://www.punkspider.org)              | Web application vulnerability search engine.                           |
 | [Vulert](https://www.vulert.com)                      | Vulert secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports Js, PHP, Java, Python, and more.|
