@@ -194,6 +194,7 @@ AI-powered cybersecurity products, autonomous security agents, and tools for sec
 
 | Link | Description |
 | ------ | ------ |
+| [agent-config-guard](https://github.com/vovanmix-oss/agent-config-guard) | Open-source static security scanner for AI coding agent and MCP configurations (`.mcp.json`, `.cursor/mcp.json`, `.codex/config.toml`) detecting unpinned `npx`/`uvx` commands, hardcoded secrets, and unsafe tool permissions with SARIF output. |
 | [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | Open-source (AGPL-3.0) AI-powered penetration testing platform with evidence-backed findings for web, API, Active Directory, and Kubernetes security assessments. |
 | [garak](https://github.com/NVIDIA/garak) | Open-source LLM vulnerability scanner for assessing the security of language models. |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Open-source testing and red teaming platform for prompts, AI agents, and RAG applications. |
