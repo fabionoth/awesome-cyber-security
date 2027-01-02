@@ -164,6 +164,7 @@ List links and description
 | [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) | Infostealer malware exposure checker.                        |
 | [IPASIS](https://ipasis.com)                          | Real-time bot detection and fraud prevention API with IP reputation, proxy/VPN detection, and email validation. |
 | [Metasploit Framework](https://www.metasploit.com/)   | Pentesting framework used by Kali Linux.                               |
+| [Molosk](https://molosk.com) | Dependency security platform with a 0-100 dependency reputation score, 3D dependency map, local scanner with 84 rules, GitHub PR check, and MCP integration inside the logged-in platform. |
 | [Netcat](http://netcat.sourceforge.net/)              | Networking utility for TCP/IP protocol.                                |
 | [NMap](https://nmap.org/)                             | Network discovery and security auditing tool.                          |
 | [OPF (Open Pentest Format)](https://cairnsecurity.com/opf) | Open, portable JSON format and open-source converters (SARIF, DefectDojo, GitLab, Markdown) for pentest findings and finding libraries. |
